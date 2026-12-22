@@ -1,12 +1,41 @@
-# React + Vite
+# Scale With Grace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Scale With Grace is a career coaching web application with a user dashboard for building resumes and cover letters, setting career goals, tracking weekly tasks and progress, and booking coaching calls.
 
-Currently, two official plugins are available:
+**Live site:** https://scalewithgrace-drab.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Authentication pages and a protected dashboard
+- Resume builder with templates and downloadable resumes
+- Cover letter tools
+- Career goal setup with a progress tracker
+- Weekly task planning
+- Coaching call booking, coaching details, and coach matching form
+- Billing and subscription pages
+- Dynamic content pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React 19 with Vite
+- Redux Toolkit and React Redux
+- React Router
+- Material UI (MUI) and Radix UI components
+- Tailwind CSS
+- React Hook Form with Zod validation
+- Axios, jsPDF, html2canvas, and Recharts
+- Framer Motion
+
+## Getting Started
+
+```bash
+git clone https://github.com/YEL-59/scalewithgrace.git
+cd scalewithgrace
+npm install
+npm run dev
+```
+
+## Author
+
+- GitHub: [YEL-59](https://github.com/YEL-59)
+- LinkedIn: [tofayel-islam](https://www.linkedin.com/in/tofayel-islam)
